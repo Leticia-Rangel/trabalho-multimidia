@@ -1,0 +1,313 @@
+{
+    "0": [
+        {
+            "keyword": "audition",
+            "score": 0.4242,
+            "start": 40.34,
+            "end": 43.64,
+            "text": "He knew about my audition process that I was going through"
+        },
+        {
+            "keyword": "audition",
+            "score": 0.4242,
+            "start": 54.84,
+            "end": 58.02,
+            "text": "But he knew that I was going through this audition process"
+        },
+        {
+            "keyword": "cynthia",
+            "score": 0.3694,
+            "start": 145.4,
+            "end": 147.4,
+            "text": "this is something that Cynthia and I"
+        },
+        {
+            "keyword": "cynthia",
+            "score": 0.3694,
+            "start": 149.4,
+            "end": 151.4,
+            "text": "The brilliant Cynthia Riva."
+        },
+        {
+            "keyword": "met",
+            "score": 0.3606,
+            "start": 145.4,
+            "end": 147.4,
+            "text": "this is something that Cynthia and I"
+        },
+        {
+            "keyword": "met",
+            "score": 0.3606,
+            "start": 194.32,
+            "end": 196.32,
+            "text": "and you met Kristen Chenoweth."
+        },
+        {
+            "keyword": "met",
+            "score": 0.3606,
+            "start": 232.24,
+            "end": 235.16,
+            "text": "I met Norbert Leo Butts,"
+        },
+        {
+            "keyword": "met",
+            "score": 0.3606,
+            "start": 232.24,
+            "end": 235.16,
+            "text": "I met Adina Manzell."
+        },
+        {
+            "keyword": "met",
+            "score": 0.3606,
+            "start": 362.84,
+            "end": 364.84,
+            "text": "I've ever met in my entire lifetime."
+        },
+        {
+            "keyword": "kristen",
+            "score": 0.3583,
+            "start": 194.32,
+            "end": 196.32,
+            "text": "and you met Kristen Chenoweth."
+        },
+        {
+            "keyword": "interview",
+            "score": 0.3193,
+            "start": 63.08,
+            "end": 67.32,
+            "text": "And two days before our interview,"
+        }
+    ],
+    "3": [
+        {
+            "keyword": "christmas",
+            "score": 0.2804,
+            "start": 46.34,
+            "end": 47.84,
+            "text": "That we did for your Christmas project."
+        },
+        {
+            "keyword": "guests",
+            "score": 0.2768,
+            "start": 284.08,
+            "end": 286.08,
+            "text": "you're one of our best smelling guests."
+        },
+        {
+            "keyword": "art",
+            "score": 0.2707,
+            "start": 2.64,
+            "end": 5.14,
+            "text": "The art on a ground floor."
+        },
+        {
+            "keyword": "art",
+            "score": 0.2707,
+            "start": 251.16,
+            "end": 253.16,
+            "text": "This isn't even part of the auction."
+        },
+        {
+            "keyword": "art",
+            "score": 0.2707,
+            "start": 328.92,
+            "end": 330.92,
+            "text": "and I asked the brilliant Max Martin"
+        },
+        {
+            "keyword": "art",
+            "score": 0.2707,
+            "start": 332.92,
+            "end": 334.92,
+            "text": "Love Max Martin."
+        },
+        {
+            "keyword": "art",
+            "score": 0.2707,
+            "start": 346.92,
+            "end": 348.92,
+            "text": "It's part of you."
+        },
+        {
+            "keyword": "happy",
+            "score": 0.2658,
+            "start": 97.26,
+            "end": 98.76,
+            "text": "I'm so happy for you."
+        },
+        {
+            "keyword": "relieved",
+            "score": 0.2533,
+            "start": 138.48,
+            "end": 140.48,
+            "text": "Are you relieved?"
+        }
+    ],
+    "4": [
+        {
+            "keyword": "wicked",
+            "score": 0.254,
+            "start": 23.22,
+            "end": 25.5,
+            "text": "But you had gotten wicked."
+        },
+        {
+            "keyword": "jimmy",
+            "score": 0.2442,
+            "start": 37.8,
+            "end": 40.34,
+            "text": "because Jimmy was being such an amazing friend to me."
+        },
+        {
+            "keyword": "felt",
+            "score": 0.2406,
+            "start": 68.82,
+            "end": 70.62,
+            "text": "You must have felt it."
+        },
+        {
+            "keyword": "christmas",
+            "score": 0.2228,
+            "start": 43.64,
+            "end": 46.34,
+            "text": "when we were filming our music video for Mass Christmas."
+        },
+        {
+            "keyword": "loved",
+            "score": 0.2114,
+            "start": 495.44,
+            "end": 497.44,
+            "text": "And I loved it so much that I."
+        }
+    ],
+    "2": [
+        {
+            "keyword": "broadway",
+            "score": 0.5024,
+            "start": 203.24,
+            "end": 205.24,
+            "text": "I got to see the original Broadway cast,"
+        },
+        {
+            "keyword": "broadway",
+            "score": 0.5024,
+            "start": 205.24,
+            "end": 207.24,
+            "text": "and they were doing the Broadway Care"
+        },
+        {
+            "keyword": "wicked",
+            "score": 0.44,
+            "start": 103.26,
+            "end": 106.06,
+            "text": "love seeing Wicked again."
+        },
+        {
+            "keyword": "wicked",
+            "score": 0.44,
+            "start": 309.0,
+            "end": 311.0,
+            "text": "I thought you were going to do it after Wicked."
+        },
+        {
+            "keyword": "backstage",
+            "score": 0.3777,
+            "start": 209.24,
+            "end": 211.24,
+            "text": "where you can bid to go backstage"
+        },
+        {
+            "keyword": "backstage",
+            "score": 0.3777,
+            "start": 228.24,
+            "end": 230.24,
+            "text": "and I got to go backstage"
+        },
+        {
+            "keyword": "acting",
+            "score": 0.3648,
+            "start": 33.3,
+            "end": 34.8,
+            "text": "are you going to do any more acting?"
+        },
+        {
+            "keyword": "acting",
+            "score": 0.3648,
+            "start": 86.0,
+            "end": 87.64,
+            "text": "you should do more acting."
+        },
+        {
+            "keyword": "cast",
+            "score": 0.338,
+            "start": 203.24,
+            "end": 205.24,
+            "text": "I got to see the original Broadway cast,"
+        },
+        {
+            "keyword": "cast",
+            "score": 0.338,
+            "start": 211.24,
+            "end": 213.24,
+            "text": "and win a tour and meet the cast."
+        },
+        {
+            "keyword": "cast",
+            "score": 0.338,
+            "start": 230.24,
+            "end": 232.24,
+            "text": "and meet the cast."
+        }
+    ],
+    "1": [
+        {
+            "keyword": "wand",
+            "score": 0.4284,
+            "start": 262.08,
+            "end": 264.08,
+            "text": "and then she gave me a little wand."
+        },
+        {
+            "keyword": "wand",
+            "score": 0.4284,
+            "start": 266.08,
+            "end": 268.08,
+            "text": "She gave you a wand and glitter or something."
+        },
+        {
+            "keyword": "glitter",
+            "score": 0.386,
+            "start": 266.08,
+            "end": 268.08,
+            "text": "She gave you a wand and glitter or something."
+        },
+        {
+            "keyword": "sparkle",
+            "score": 0.3462,
+            "start": 78.3,
+            "end": 80.3,
+            "text": "this big pink choker sparkle thing."
+        },
+        {
+            "keyword": "soap",
+            "score": 0.3425,
+            "start": 278.08,
+            "end": 280.08,
+            "text": "I used other soap as well."
+        },
+        {
+            "keyword": "shower",
+            "score": 0.3197,
+            "start": 268.08,
+            "end": 270.08,
+            "text": "the shower gel."
+        },
+        {
+            "keyword": "shower",
+            "score": 0.3197,
+            "start": 272.08,
+            "end": 274.08,
+            "text": "of magical shower gel,"
+        }
+    ]
+}

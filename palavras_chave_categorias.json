@@ -1,0 +1,4260 @@
+[
+    {
+        "start": 0.0,
+        "end": 2.64,
+        "text": "Can you feel the love in the building?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "building"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "love"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "feel"
+            }
+        ]
+    },
+    {
+        "start": 2.64,
+        "end": 5.14,
+        "text": "The art on a ground floor.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "art"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "floor"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "ground"
+            }
+        ]
+    },
+    {
+        "start": 6.34,
+        "end": 7.98,
+        "text": "Thank you so much.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thank"
+            }
+        ]
+    },
+    {
+        "start": 9.78,
+        "end": 12.48,
+        "text": "How was everything?",
+        "categorias": []
+    },
+    {
+        "start": 12.48,
+        "end": 13.94,
+        "text": "It's been so many years.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "years"
+            }
+        ]
+    },
+    {
+        "start": 13.94,
+        "end": 15.82,
+        "text": "It's been a while.",
+        "categorias": []
+    },
+    {
+        "start": 13.94,
+        "end": 15.82,
+        "text": "It's been actually physically here.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "physically"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "actually"
+            }
+        ]
+    },
+    {
+        "start": 15.82,
+        "end": 17.82,
+        "text": "Last time you did me a favor.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "favor"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "did"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "time"
+            }
+        ]
+    },
+    {
+        "start": 17.82,
+        "end": 19.56,
+        "text": "It was during Zoom.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "zoom"
+            }
+        ]
+    },
+    {
+        "start": 19.56,
+        "end": 22.02,
+        "text": "You helped us out.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "helped"
+            }
+        ]
+    },
+    {
+        "start": 19.56,
+        "end": 22.02,
+        "text": "you did me a nice solid.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "solid"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "did"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "nice"
+            }
+        ]
+    },
+    {
+        "start": 22.02,
+        "end": 23.22,
+        "text": "You me a favor.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "favor"
+            }
+        ]
+    },
+    {
+        "start": 23.22,
+        "end": 25.5,
+        "text": "But you had gotten wicked.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wicked"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "gotten"
+            }
+        ]
+    },
+    {
+        "start": 25.5,
+        "end": 27.06,
+        "text": "but I couldn't tell you yet.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tell"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "couldn"
+            }
+        ]
+    },
+    {
+        "start": 30.66,
+        "end": 33.3,
+        "text": "so we're talking and I'm going like,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "like"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "talking"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "going"
+            }
+        ]
+    },
+    {
+        "start": 33.3,
+        "end": 34.8,
+        "text": "are you going to do any more acting?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "acting"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "going"
+            }
+        ]
+    },
+    {
+        "start": 34.8,
+        "end": 36.3,
+        "text": "And you're like,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "like"
+            }
+        ]
+    },
+    {
+        "start": 36.3,
+        "end": 37.8,
+        "text": "This was the sweetest thing ever",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sweetest"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thing"
+            }
+        ]
+    },
+    {
+        "start": 37.8,
+        "end": 40.34,
+        "text": "because Jimmy was being such an amazing friend to me.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "jimmy"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "friend"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "amazing"
+            }
+        ]
+    },
+    {
+        "start": 40.34,
+        "end": 43.64,
+        "text": "He knew about my audition process that I was going through",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "audition"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "process"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "knew"
+            }
+        ]
+    },
+    {
+        "start": 43.64,
+        "end": 46.34,
+        "text": "when we were filming our music video for Mass Christmas.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "christmas"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "filming"
+            },
+            {
+                "categoria": "music",
+                "id": 0,
+                "keyword": "music"
+            }
+        ]
+    },
+    {
+        "start": 46.34,
+        "end": 47.84,
+        "text": "That we did for your Christmas project.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "christmas"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "project"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "did"
+            }
+        ]
+    },
+    {
+        "start": 47.84,
+        "end": 48.84,
+        "text": "Thank you for doing that.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "doing"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thank"
+            }
+        ]
+    },
+    {
+        "start": 48.84,
+        "end": 50.84,
+        "text": "That was so much fun.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "fun"
+            }
+        ]
+    },
+    {
+        "start": 50.84,
+        "end": 52.84,
+        "text": "It was the best.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "best"
+            }
+        ]
+    },
+    {
+        "start": 50.84,
+        "end": 52.84,
+        "text": "I had so much fun.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "fun"
+            }
+        ]
+    },
+    {
+        "start": 52.84,
+        "end": 54.84,
+        "text": "I had so much fun,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "fun"
+            }
+        ]
+    },
+    {
+        "start": 52.84,
+        "end": 54.84,
+        "text": "That was the best day.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "day"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "best"
+            }
+        ]
+    },
+    {
+        "start": 54.84,
+        "end": 58.02,
+        "text": "But he knew that I was going through this audition process",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "audition"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "knew"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "process"
+            }
+        ]
+    },
+    {
+        "start": 58.04,
+        "end": 61.08,
+        "text": "and I couldn't tell anyone that I had the role yet.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "role"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tell"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "couldn"
+            }
+        ]
+    },
+    {
+        "start": 61.08,
+        "end": 63.08,
+        "text": "I was like sworn to secrecy.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "secrecy"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sworn"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "like"
+            }
+        ]
+    },
+    {
+        "start": 63.08,
+        "end": 67.32,
+        "text": "And two days before our interview,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "interview"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "days"
+            }
+        ]
+    },
+    {
+        "start": 63.08,
+        "end": 67.32,
+        "text": "I had gotten the call.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "gotten"
+            }
+        ]
+    },
+    {
+        "start": 67.32,
+        "end": 68.82,
+        "text": "And I was like,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "like"
+            }
+        ]
+    },
+    {
+        "start": 68.82,
+        "end": 70.62,
+        "text": "Did you feel the power?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "power"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "feel"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "did"
+            }
+        ]
+    },
+    {
+        "start": 68.82,
+        "end": 70.62,
+        "text": "You must have felt it.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "felt"
+            }
+        ]
+    },
+    {
+        "start": 70.62,
+        "end": 72.32,
+        "text": "but I was trying to subliminally,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "subliminally"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "trying"
+            }
+        ]
+    },
+    {
+        "start": 72.32,
+        "end": 75.12,
+        "text": "tell you through the screen that I got it.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "screen"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "got"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tell"
+            }
+        ]
+    },
+    {
+        "start": 75.12,
+        "end": 78.3,
+        "text": "So I was wearing.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wearing"
+            }
+        ]
+    },
+    {
+        "start": 75.12,
+        "end": 78.3,
+        "text": "So I wore this big pink embellishment,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "pink"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "embellishment"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wore"
+            }
+        ]
+    },
+    {
+        "start": 78.3,
+        "end": 80.3,
+        "text": "this big pink choker sparkle thing.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "choker"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sparkle"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "pink"
+            }
+        ]
+    },
+    {
+        "start": 80.3,
+        "end": 82.5,
+        "text": "To give me a sign.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sign"
+            }
+        ]
+    },
+    {
+        "start": 80.3,
+        "end": 82.5,
+        "text": "maybe he'll think that's",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "maybe"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "think"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "ll"
+            }
+        ]
+    },
+    {
+        "start": 82.5,
+        "end": 84.5,
+        "text": "the fact that I got it.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "fact"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "got"
+            }
+        ]
+    },
+    {
+        "start": 84.5,
+        "end": 86.0,
+        "text": "It didn't work.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "didn"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "work"
+            }
+        ]
+    },
+    {
+        "start": 84.5,
+        "end": 86.0,
+        "text": "Here's the thing.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thing"
+            }
+        ]
+    },
+    {
+        "start": 86.0,
+        "end": 87.64,
+        "text": "You were so sweet.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sweet"
+            }
+        ]
+    },
+    {
+        "start": 86.0,
+        "end": 87.64,
+        "text": "you should do more acting.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "acting"
+            }
+        ]
+    },
+    {
+        "start": 87.76,
+        "end": 89.26,
+        "text": "And I was like,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "like"
+            }
+        ]
+    },
+    {
+        "start": 89.26,
+        "end": 90.26,
+        "text": "You don't have to say that.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "say"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "don"
+            }
+        ]
+    },
+    {
+        "start": 90.26,
+        "end": 93.26,
+        "text": "I knew it in my head.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "knew"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "head"
+            }
+        ]
+    },
+    {
+        "start": 93.26,
+        "end": 95.26,
+        "text": "I kept the secret as well.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "secret"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "kept"
+            }
+        ]
+    },
+    {
+        "start": 97.26,
+        "end": 98.76,
+        "text": "I'm so happy for you.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "happy"
+            }
+        ]
+    },
+    {
+        "start": 98.76,
+        "end": 103.26,
+        "text": "I found a tweet that you put out in 2011,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tweet"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "2011"
+            }
+        ]
+    },
+    {
+        "start": 103.26,
+        "end": 106.06,
+        "text": "love seeing Wicked again.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wicked"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "love"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "seeing"
+            }
+        ]
+    },
+    {
+        "start": 103.26,
+        "end": 106.06,
+        "text": "Amazing production.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "production"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "amazing"
+            }
+        ]
+    },
+    {
+        "start": 106.06,
+        "end": 108.56,
+        "text": "Made me realize,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "realize"
+            }
+        ]
+    },
+    {
+        "start": 106.06,
+        "end": 108.56,
+        "text": "how badly I want to play Glinda",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "glinda"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "play"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "badly"
+            }
+        ]
+    },
+    {
+        "start": 118.48,
+        "end": 120.48,
+        "text": "It's the first time.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "time"
+            }
+        ]
+    },
+    {
+        "start": 120.48,
+        "end": 122.48,
+        "text": "Can you believe this?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "believe"
+            }
+        ]
+    },
+    {
+        "start": 122.48,
+        "end": 124.48,
+        "text": "I know how much work went into this,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "work"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "know"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "went"
+            }
+        ]
+    },
+    {
+        "start": 124.48,
+        "end": 126.48,
+        "text": "because I would check in with you and go,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "check"
+            }
+        ]
+    },
+    {
+        "start": 124.48,
+        "end": 126.48,
+        "text": "how's it going?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "going"
+            }
+        ]
+    },
+    {
+        "start": 128.48,
+        "end": 130.48,
+        "text": "And I think even just,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "think"
+            }
+        ]
+    },
+    {
+        "start": 128.48,
+        "end": 130.48,
+        "text": "good bless you.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "bless"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "good"
+            }
+        ]
+    },
+    {
+        "start": 130.48,
+        "end": 132.48,
+        "text": "Nice to see you.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "nice"
+            }
+        ]
+    },
+    {
+        "start": 132.48,
+        "end": 134.48,
+        "text": "Someone's teasing you,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "teasing"
+            }
+        ]
+    },
+    {
+        "start": 134.48,
+        "end": 136.48,
+        "text": "But you get this role,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "role"
+            }
+        ]
+    },
+    {
+        "start": 136.48,
+        "end": 138.48,
+        "text": "Now the trailer's out.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "trailer"
+            }
+        ]
+    },
+    {
+        "start": 138.48,
+        "end": 140.48,
+        "text": "Everyone got to see it.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "got"
+            }
+        ]
+    },
+    {
+        "start": 138.48,
+        "end": 140.48,
+        "text": "Are you relieved?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "relieved"
+            }
+        ]
+    },
+    {
+        "start": 140.48,
+        "end": 142.48,
+        "text": "I can talk about everything.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "talk"
+            }
+        ]
+    },
+    {
+        "start": 142.48,
+        "end": 144.48,
+        "text": "It's just so surreal to see,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "surreal"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            }
+        ]
+    },
+    {
+        "start": 145.4,
+        "end": 147.4,
+        "text": "this is something that Cynthia and I",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "cynthia"
+            }
+        ]
+    },
+    {
+        "start": 147.4,
+        "end": 149.4,
+        "text": "lived every single day.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "lived"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "day"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "single"
+            }
+        ]
+    },
+    {
+        "start": 149.4,
+        "end": 151.4,
+        "text": "The brilliant Cynthia Riva.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "cynthia"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "riva"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "brilliant"
+            }
+        ]
+    },
+    {
+        "start": 153.4,
+        "end": 155.4,
+        "text": "it was hours for so long,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "hours"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "long"
+            }
+        ]
+    },
+    {
+        "start": 155.4,
+        "end": 157.4,
+        "text": "and it was just every single day for such a long time,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "day"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "long"
+            }
+        ]
+    },
+    {
+        "start": 157.4,
+        "end": 159.4,
+        "text": "and to share it with people,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "share"
+            },
+            {
+                "categoria": "people",
+                "id": 1,
+                "keyword": "people"
+            }
+        ]
+    },
+    {
+        "start": 159.4,
+        "end": 161.4,
+        "text": "and to feel the love that we've received",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "love"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "feel"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "ve"
+            }
+        ]
+    },
+    {
+        "start": 161.4,
+        "end": 163.4,
+        "text": "in response has been really overwhelming.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "overwhelming"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "response"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "really"
+            }
+        ]
+    },
+    {
+        "start": 163.4,
+        "end": 165.4,
+        "text": "But the funniest thing is,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "funniest"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thing"
+            }
+        ]
+    },
+    {
+        "start": 165.4,
+        "end": 167.4,
+        "text": "it must be so weird to see it",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "weird"
+            }
+        ]
+    },
+    {
+        "start": 167.4,
+        "end": 169.4,
+        "text": "with all the VFX now.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "vfx"
+            }
+        ]
+    },
+    {
+        "start": 169.4,
+        "end": 171.4,
+        "text": "Isn't that weird?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "weird"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "isn"
+            }
+        ]
+    },
+    {
+        "start": 171.4,
+        "end": 173.4,
+        "text": "They did add some flying monkeys and some animals.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "monkeys"
+            },
+            {
+                "categoria": "animals",
+                "id": 13,
+                "keyword": "animals"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "flying"
+            }
+        ]
+    },
+    {
+        "start": 174.32,
+        "end": 176.32,
+        "text": "But these were really practical sets",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sets"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "practical"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "really"
+            }
+        ]
+    },
+    {
+        "start": 176.32,
+        "end": 178.32,
+        "text": "that we were so blessed to be a part of.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "blessed"
+            }
+        ]
+    },
+    {
+        "start": 178.32,
+        "end": 180.32,
+        "text": "that world is your.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "world"
+            }
+        ]
+    },
+    {
+        "start": 180.32,
+        "end": 182.32,
+        "text": "Nathan designed these incredible sets",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "nathan"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sets"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "designed"
+            }
+        ]
+    },
+    {
+        "start": 182.32,
+        "end": 184.32,
+        "text": "and spent months and months building them.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "building"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "months"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "spent"
+            }
+        ]
+    },
+    {
+        "start": 184.32,
+        "end": 186.32,
+        "text": "So what you're seeing is where we got to be for two years.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "years"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "seeing"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "got"
+            }
+        ]
+    },
+    {
+        "start": 186.32,
+        "end": 188.32,
+        "text": "That's a real thing.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "real"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thing"
+            }
+        ]
+    },
+    {
+        "start": 186.32,
+        "end": 188.32,
+        "text": "It was just so special.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "special"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            }
+        ]
+    },
+    {
+        "start": 190.32,
+        "end": 192.32,
+        "text": "Do you remember once we talked about that you.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "remember"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "talked"
+            }
+        ]
+    },
+    {
+        "start": 192.32,
+        "end": 194.32,
+        "text": "I think it was wicked we were talking about,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wicked"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "think"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "talking"
+            }
+        ]
+    },
+    {
+        "start": 194.32,
+        "end": 196.32,
+        "text": "and you met Kristen Chenoweth.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "kristen"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "met"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "chenoweth"
+            }
+        ]
+    },
+    {
+        "start": 196.32,
+        "end": 198.32,
+        "text": "And you were ten,",
+        "categorias": []
+    },
+    {
+        "start": 196.32,
+        "end": 198.32,
+        "text": "ten or something?",
+        "categorias": []
+    },
+    {
+        "start": 198.32,
+        "end": 200.32,
+        "text": "So I was ten years old,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "old"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "years"
+            }
+        ]
+    },
+    {
+        "start": 200.32,
+        "end": 202.32,
+        "text": "and I was so lucky my mom spoiled me.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "spoiled"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "lucky"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "mom"
+            }
+        ]
+    },
+    {
+        "start": 203.24,
+        "end": 205.24,
+        "text": "I got to see the original Broadway cast,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "cast"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "broadway"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "original"
+            }
+        ]
+    },
+    {
+        "start": 205.24,
+        "end": 207.24,
+        "text": "and they were doing the Broadway Care",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "broadway"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "care"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "doing"
+            }
+        ]
+    },
+    {
+        "start": 207.24,
+        "end": 209.24,
+        "text": "and Zequity Fights AIDS auction,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "aids"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "zequity"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "auction"
+            }
+        ]
+    },
+    {
+        "start": 209.24,
+        "end": 211.24,
+        "text": "where you can bid to go backstage",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "backstage"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "bid"
+            }
+        ]
+    },
+    {
+        "start": 211.24,
+        "end": 213.24,
+        "text": "and win a tour and meet the cast.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tour"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "cast"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "meet"
+            }
+        ]
+    },
+    {
+        "start": 213.24,
+        "end": 215.24,
+        "text": "And I kept raising my hand,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "hand"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "raising"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "kept"
+            }
+        ]
+    },
+    {
+        "start": 215.24,
+        "end": 217.24,
+        "text": "and my mom was like,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "mom"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "like"
+            }
+        ]
+    },
+    {
+        "start": 217.24,
+        "end": 219.24,
+        "text": "And I kept bidding.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "bidding"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "kept"
+            }
+        ]
+    },
+    {
+        "start": 219.24,
+        "end": 222.24,
+        "text": "we don't have Ariana Grande money yet,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "ariana"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "grande"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "money"
+            }
+        ]
+    },
+    {
+        "start": 224.24,
+        "end": 226.24,
+        "text": "We are living in our world right now.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "living"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "world"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "right"
+            }
+        ]
+    },
+    {
+        "start": 226.24,
+        "end": 228.24,
+        "text": "Stop bidding on this.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "bidding"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "stop"
+            }
+        ]
+    },
+    {
+        "start": 228.24,
+        "end": 230.24,
+        "text": "But she spoiled me,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "spoiled"
+            }
+        ]
+    },
+    {
+        "start": 228.24,
+        "end": 230.24,
+        "text": "and I got to go backstage",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "backstage"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "got"
+            }
+        ]
+    },
+    {
+        "start": 230.24,
+        "end": 232.24,
+        "text": "and meet the cast.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "cast"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "meet"
+            }
+        ]
+    },
+    {
+        "start": 232.24,
+        "end": 235.16,
+        "text": "I met Norbert Leo Butts,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "leo"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "norbert"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "met"
+            }
+        ]
+    },
+    {
+        "start": 232.24,
+        "end": 235.16,
+        "text": "I met Adina Manzell.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "manzell"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "adina"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "met"
+            }
+        ]
+    },
+    {
+        "start": 237.16,
+        "end": 239.16,
+        "text": "I love everyone so much.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "love"
+            }
+        ]
+    },
+    {
+        "start": 239.16,
+        "end": 241.16,
+        "text": "But we got to Kristen's dressing room,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "kristen"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "dressing"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "room"
+            }
+        ]
+    },
+    {
+        "start": 241.16,
+        "end": 243.16,
+        "text": "which was at the very end of the hall,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "hall"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "end"
+            }
+        ]
+    },
+    {
+        "start": 243.16,
+        "end": 245.16,
+        "text": "and she invited me in",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "invited"
+            }
+        ]
+    },
+    {
+        "start": 245.16,
+        "end": 247.16,
+        "text": "and let me overstay my welcome.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "overstay"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "let"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "welcome"
+            }
+        ]
+    },
+    {
+        "start": 247.16,
+        "end": 249.16,
+        "text": "we cleaned it up together.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "cleaned"
+            }
+        ]
+    },
+    {
+        "start": 251.16,
+        "end": 253.16,
+        "text": "This isn't even part of the auction.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "auction"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "isn"
+            }
+        ]
+    },
+    {
+        "start": 253.16,
+        "end": 255.16,
+        "text": "I didn't know this part of the prize.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "prize"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "know"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "didn"
+            }
+        ]
+    },
+    {
+        "start": 255.16,
+        "end": 257.16,
+        "text": "was that a part of the bid?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "bid"
+            }
+        ]
+    },
+    {
+        "start": 257.16,
+        "end": 259.16,
+        "text": "this is amazing.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "amazing"
+            }
+        ]
+    },
+    {
+        "start": 259.16,
+        "end": 261.16,
+        "text": "You have to get to clean up",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "clean"
+            }
+        ]
+    },
+    {
+        "start": 262.08,
+        "end": 264.08,
+        "text": "and then she gave me a little wand.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wand"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "little"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "gave"
+            }
+        ]
+    },
+    {
+        "start": 264.08,
+        "end": 266.08,
+        "text": "you told me this is what you told me.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "told"
+            }
+        ]
+    },
+    {
+        "start": 266.08,
+        "end": 268.08,
+        "text": "She gave you a wand and glitter or something.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "glitter"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wand"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "gave"
+            }
+        ]
+    },
+    {
+        "start": 268.08,
+        "end": 270.08,
+        "text": "the shower gel.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "gel"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "shower"
+            }
+        ]
+    },
+    {
+        "start": 270.08,
+        "end": 272.08,
+        "text": "She gave me this little tiny thing",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tiny"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "little"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thing"
+            }
+        ]
+    },
+    {
+        "start": 272.08,
+        "end": 274.08,
+        "text": "of magical shower gel,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "gel"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "shower"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "magical"
+            }
+        ]
+    },
+    {
+        "start": 274.08,
+        "end": 276.08,
+        "text": "and I remember every single day",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "remember"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "day"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "single"
+            }
+        ]
+    },
+    {
+        "start": 276.08,
+        "end": 278.08,
+        "text": "dipping a tiny little pinky in",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "dipping"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "pinky"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "little"
+            }
+        ]
+    },
+    {
+        "start": 278.08,
+        "end": 280.08,
+        "text": "and using a little.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "using"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "little"
+            }
+        ]
+    },
+    {
+        "start": 278.08,
+        "end": 280.08,
+        "text": "I used other soap as well.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "soap"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "used"
+            }
+        ]
+    },
+    {
+        "start": 282.08,
+        "end": 284.08,
+        "text": "If you can smell Ariana,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "ariana"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "smell"
+            }
+        ]
+    },
+    {
+        "start": 284.08,
+        "end": 286.08,
+        "text": "you're one of our best smelling guests.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "guests"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "smelling"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "best"
+            }
+        ]
+    },
+    {
+        "start": 286.08,
+        "end": 288.08,
+        "text": "Thank you very much.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thank"
+            }
+        ]
+    },
+    {
+        "start": 288.08,
+        "end": 290.08,
+        "text": "You're always clean and fresh and beautiful smell.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "smell"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "clean"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "fresh"
+            }
+        ]
+    },
+    {
+        "start": 291.0,
+        "end": 293.0,
+        "text": "maybe that was real.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "real"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "maybe"
+            }
+        ]
+    },
+    {
+        "start": 293.0,
+        "end": 295.0,
+        "text": "Congratulations on everything.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "congratulations"
+            }
+        ]
+    },
+    {
+        "start": 295.0,
+        "end": 297.0,
+        "text": "And then the album,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "album"
+            }
+        ]
+    },
+    {
+        "start": 295.0,
+        "end": 297.0,
+        "text": "which kind of came.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "kind"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "came"
+            }
+        ]
+    },
+    {
+        "start": 301.0,
+        "end": 303.0,
+        "text": "Eternal Sunshine",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sunshine"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "eternal"
+            }
+        ]
+    },
+    {
+        "start": 303.0,
+        "end": 305.0,
+        "text": "kind of came as a surprise to the fans,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "surprise"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "fans"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "came"
+            }
+        ]
+    },
+    {
+        "start": 305.0,
+        "end": 307.0,
+        "text": "who I study every move that you make.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "study"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "make"
+            }
+        ]
+    },
+    {
+        "start": 307.0,
+        "end": 309.0,
+        "text": "why are you going to put it in my mouth?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "mouth"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "going"
+            }
+        ]
+    },
+    {
+        "start": 309.0,
+        "end": 311.0,
+        "text": "I thought you were going to do it after Wicked.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wicked"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thought"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "going"
+            }
+        ]
+    },
+    {
+        "start": 311.0,
+        "end": 313.0,
+        "text": "I thought that as well.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thought"
+            }
+        ]
+    },
+    {
+        "start": 317.0,
+        "end": 319.0,
+        "text": "When the strike happened,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "strike"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "happened"
+            }
+        ]
+    },
+    {
+        "start": 319.0,
+        "end": 320.92,
+        "text": "I went home to see my family,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "home"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "family"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "went"
+            }
+        ]
+    },
+    {
+        "start": 320.92,
+        "end": 322.92,
+        "text": "First and foremost,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "foremost"
+            }
+        ]
+    },
+    {
+        "start": 320.92,
+        "end": 322.92,
+        "text": "I went to see",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "went"
+            }
+        ]
+    },
+    {
+        "start": 322.92,
+        "end": 324.92,
+        "text": "Nona and my dad and my family.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "family"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "nona"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "dad"
+            }
+        ]
+    },
+    {
+        "start": 324.92,
+        "end": 326.92,
+        "text": "And after that,",
+        "categorias": []
+    },
+    {
+        "start": 326.92,
+        "end": 328.92,
+        "text": "I booked a week in the studio",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "studio"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "booked"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "week"
+            }
+        ]
+    },
+    {
+        "start": 328.92,
+        "end": 330.92,
+        "text": "and I asked the brilliant Max Martin",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "martin"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "max"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "asked"
+            }
+        ]
+    },
+    {
+        "start": 330.92,
+        "end": 332.92,
+        "text": "if he wanted to come be with me.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "come"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wanted"
+            }
+        ]
+    },
+    {
+        "start": 332.92,
+        "end": 334.92,
+        "text": "Love Max Martin.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "martin"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "max"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "love"
+            }
+        ]
+    },
+    {
+        "start": 334.92,
+        "end": 336.92,
+        "text": "This week in the studio,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "week"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "studio"
+            }
+        ]
+    },
+    {
+        "start": 336.92,
+        "end": 338.92,
+        "text": "it was just the two of us,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            }
+        ]
+    },
+    {
+        "start": 336.92,
+        "end": 338.92,
+        "text": "and by the end of the week,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "week"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "end"
+            }
+        ]
+    },
+    {
+        "start": 338.92,
+        "end": 340.92,
+        "text": "five songs that are on this album,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "songs"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "album"
+            }
+        ]
+    },
+    {
+        "start": 340.92,
+        "end": 342.92,
+        "text": "and he was like,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "like"
+            }
+        ]
+    },
+    {
+        "start": 340.92,
+        "end": 342.92,
+        "text": "just keep going",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "going"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            }
+        ]
+    },
+    {
+        "start": 342.92,
+        "end": 344.92,
+        "text": "and I'll come back in a month,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "month"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "come"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "ll"
+            }
+        ]
+    },
+    {
+        "start": 344.92,
+        "end": 346.92,
+        "text": "and it just came out that way.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "way"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "came"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            }
+        ]
+    },
+    {
+        "start": 346.92,
+        "end": 348.92,
+        "text": "You can't stop,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "stop"
+            }
+        ]
+    },
+    {
+        "start": 346.92,
+        "end": 348.92,
+        "text": "It's part of you.",
+        "categorias": []
+    },
+    {
+        "start": 348.92,
+        "end": 350.84,
+        "text": "You're such a pro.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "pro"
+            }
+        ]
+    },
+    {
+        "start": 348.92,
+        "end": 350.84,
+        "text": "We did our songs.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "songs"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "did"
+            }
+        ]
+    },
+    {
+        "start": 350.84,
+        "end": 352.84,
+        "text": "Our comedy song together.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "song"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "comedy"
+            }
+        ]
+    },
+    {
+        "start": 352.84,
+        "end": 354.84,
+        "text": "what do you think of this?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "think"
+            }
+        ]
+    },
+    {
+        "start": 354.84,
+        "end": 356.84,
+        "text": "And you took to the next level.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "level"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "took"
+            }
+        ]
+    },
+    {
+        "start": 356.84,
+        "end": 358.84,
+        "text": "You just got in the studio,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "studio"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "got"
+            }
+        ]
+    },
+    {
+        "start": 358.84,
+        "end": 360.84,
+        "text": "You're harmonizing with yourself.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "harmonizing"
+            }
+        ]
+    },
+    {
+        "start": 360.84,
+        "end": 362.84,
+        "text": "are you kidding me?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "kidding"
+            }
+        ]
+    },
+    {
+        "start": 360.84,
+        "end": 362.84,
+        "text": "You're the most talented person",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "talented"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "person"
+            }
+        ]
+    },
+    {
+        "start": 362.84,
+        "end": 364.84,
+        "text": "I've ever met in my entire lifetime.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "met"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "lifetime"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "entire"
+            }
+        ]
+    },
+    {
+        "start": 364.84,
+        "end": 366.84,
+        "text": "Let's do generous.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "generous"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "let"
+            }
+        ]
+    },
+    {
+        "start": 364.84,
+        "end": 366.84,
+        "text": "That's very nice.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "nice"
+            }
+        ]
+    },
+    {
+        "start": 366.84,
+        "end": 368.84,
+        "text": "And then you put this out and it went number one,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "number"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "went"
+            }
+        ]
+    },
+    {
+        "start": 376.84,
+        "end": 380.76,
+        "text": "You broke a record.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "record"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "broke"
+            }
+        ]
+    },
+    {
+        "start": 376.84,
+        "end": 380.76,
+        "text": "You became the first female artist",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "artist"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "female"
+            }
+        ]
+    },
+    {
+        "start": 380.76,
+        "end": 382.76,
+        "text": "to have 14 songs surpass one billion streams",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "songs"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "streams"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "billion"
+            }
+        ]
+    },
+    {
+        "start": 386.76,
+        "end": 388.76,
+        "text": "I feel like that's not true.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "true"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "feel"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "like"
+            }
+        ]
+    },
+    {
+        "start": 388.76,
+        "end": 390.76,
+        "text": "That can't be for a million.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "million"
+            }
+        ]
+    },
+    {
+        "start": 390.76,
+        "end": 392.76,
+        "text": "40 billion with a B.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "billion"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "40"
+            }
+        ]
+    },
+    {
+        "start": 392.76,
+        "end": 394.76,
+        "text": "Isn't that the most bizarre?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "bizarre"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "isn"
+            }
+        ]
+    },
+    {
+        "start": 394.76,
+        "end": 396.76,
+        "text": "I know you don't do it for these awards,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "awards"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "don"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "know"
+            }
+        ]
+    },
+    {
+        "start": 396.76,
+        "end": 398.76,
+        "text": "Just keep going,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "going"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            }
+        ]
+    },
+    {
+        "start": 398.76,
+        "end": 400.76,
+        "text": "You're so great.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "great"
+            }
+        ]
+    },
+    {
+        "start": 398.76,
+        "end": 400.76,
+        "text": "And the boy is mine.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "boy"
+            }
+        ]
+    },
+    {
+        "start": 400.76,
+        "end": 402.76,
+        "text": "You're doing that tonight?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tonight"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "doing"
+            }
+        ]
+    },
+    {
+        "start": 402.76,
+        "end": 404.76,
+        "text": "we're doing that tonight.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tonight"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "doing"
+            }
+        ]
+    },
+    {
+        "start": 405.68,
+        "end": 407.68,
+        "text": "And the video comes out tomorrow morning.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tomorrow"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "video"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "morning"
+            }
+        ]
+    },
+    {
+        "start": 407.68,
+        "end": 409.68,
+        "text": "Directed by Christian Pinespar.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "pinespar"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "directed"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "christian"
+            }
+        ]
+    },
+    {
+        "start": 411.68,
+        "end": 413.68,
+        "text": "about the video for the boy's mind,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "video"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "mind"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "boy"
+            }
+        ]
+    },
+    {
+        "start": 413.68,
+        "end": 415.68,
+        "text": "but I heard rumors.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "rumors"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "heard"
+            }
+        ]
+    },
+    {
+        "start": 415.68,
+        "end": 417.68,
+        "text": "It's on the tip of my tongue.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tongue"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tip"
+            }
+        ]
+    },
+    {
+        "start": 419.68,
+        "end": 421.68,
+        "text": "There's cameos.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "cameos"
+            }
+        ]
+    },
+    {
+        "start": 421.68,
+        "end": 423.68,
+        "text": "People we know.",
+        "categorias": [
+            {
+                "categoria": "people",
+                "id": 1,
+                "keyword": "people"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "know"
+            }
+        ]
+    },
+    {
+        "start": 423.68,
+        "end": 425.68,
+        "text": "there are a couple of little things.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "little"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "things"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "couple"
+            }
+        ]
+    },
+    {
+        "start": 425.68,
+        "end": 427.68,
+        "text": "The video stars Pen Badgley,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "badgley"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "video"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "pen"
+            }
+        ]
+    },
+    {
+        "start": 429.68,
+        "end": 431.68,
+        "text": "I've been a fan of my entire life.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "fan"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "life"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "entire"
+            }
+        ]
+    },
+    {
+        "start": 431.68,
+        "end": 433.68,
+        "text": "So it was just so amazing to work with him.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "amazing"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "work"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "just"
+            }
+        ]
+    },
+    {
+        "start": 433.68,
+        "end": 435.6,
+        "text": "I'm such a fan.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "fan"
+            }
+        ]
+    },
+    {
+        "start": 433.68,
+        "end": 435.6,
+        "text": "He's a good guy.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "guy"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "good"
+            }
+        ]
+    },
+    {
+        "start": 437.6,
+        "end": 439.6,
+        "text": "That comes out tomorrow and call",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tomorrow"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "comes"
+            }
+        ]
+    },
+    {
+        "start": 439.6,
+        "end": 441.6,
+        "text": "all of your favorite radio stations",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "radio"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "stations"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "favorite"
+            }
+        ]
+    },
+    {
+        "start": 441.6,
+        "end": 443.6,
+        "text": "and requests as well.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "requests"
+            }
+        ]
+    },
+    {
+        "start": 443.6,
+        "end": 445.6,
+        "text": "I wanted to show you something.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wanted"
+            }
+        ]
+    },
+    {
+        "start": 445.6,
+        "end": 447.6,
+        "text": "Is this that good that I didn't have?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "good"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "didn"
+            }
+        ]
+    },
+    {
+        "start": 447.6,
+        "end": 449.6,
+        "text": "Are you my mom or my publicist?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "publicist"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "mom"
+            }
+        ]
+    },
+    {
+        "start": 451.6,
+        "end": 453.6,
+        "text": "I wanted to tell you that tonight.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tell"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tonight"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wanted"
+            }
+        ]
+    },
+    {
+        "start": 453.6,
+        "end": 455.6,
+        "text": "I don't know why I just felt like saying that.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "saying"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "felt"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "don"
+            }
+        ]
+    },
+    {
+        "start": 455.6,
+        "end": 457.6,
+        "text": "Because I love radio and I listen to you",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "radio"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "listen"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "love"
+            }
+        ]
+    },
+    {
+        "start": 457.6,
+        "end": 459.6,
+        "text": "on Sirius XM and all the stuff.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sirius"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "xm"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "stuff"
+            }
+        ]
+    },
+    {
+        "start": 459.6,
+        "end": 461.6,
+        "text": "So why not call them up and talk to your DJs?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "djs"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "talk"
+            }
+        ]
+    },
+    {
+        "start": 462.52,
+        "end": 464.52,
+        "text": "What do you want to hear?",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "hear"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "want"
+            }
+        ]
+    },
+    {
+        "start": 464.52,
+        "end": 466.52,
+        "text": "I want to hear a.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "hear"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "want"
+            }
+        ]
+    },
+    {
+        "start": 468.52,
+        "end": 472.52,
+        "text": "I'm playing for you right now on Z10745.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "z10745"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "playing"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "right"
+            }
+        ]
+    },
+    {
+        "start": 472.52,
+        "end": 474.52,
+        "text": "that's incredible.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "incredible"
+            }
+        ]
+    },
+    {
+        "start": 472.52,
+        "end": 474.52,
+        "text": "Thank you for that.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "thank"
+            }
+        ]
+    },
+    {
+        "start": 476.52,
+        "end": 478.52,
+        "text": "I'm trying to be in character.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "character"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "trying"
+            }
+        ]
+    },
+    {
+        "start": 478.52,
+        "end": 480.52,
+        "text": "Now I'm out of character.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "character"
+            }
+        ]
+    },
+    {
+        "start": 480.52,
+        "end": 482.52,
+        "text": "I've known you for years and you're an awesome family",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "family"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "years"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "awesome"
+            }
+        ]
+    },
+    {
+        "start": 482.52,
+        "end": 484.52,
+        "text": "and known to your mom,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "mom"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "known"
+            }
+        ]
+    },
+    {
+        "start": 484.52,
+        "end": 486.52,
+        "text": "and your brother.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "brother"
+            }
+        ]
+    },
+    {
+        "start": 486.52,
+        "end": 488.52,
+        "text": "you gave me one of the nicest things ever.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "nicest"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "gave"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "things"
+            }
+        ]
+    },
+    {
+        "start": 488.52,
+        "end": 490.52,
+        "text": "I don't know if you remember.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "remember"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "don"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "know"
+            }
+        ]
+    },
+    {
+        "start": 490.52,
+        "end": 493.44,
+        "text": "You gave me a sweatshirt with your baby picture on.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sweatshirt"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "baby"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "picture"
+            }
+        ]
+    },
+    {
+        "start": 495.44,
+        "end": 497.44,
+        "text": "And I loved it so much that I.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "loved"
+            }
+        ]
+    },
+    {
+        "start": 497.44,
+        "end": 499.44,
+        "text": "I look exactly the same.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "look"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "exactly"
+            }
+        ]
+    },
+    {
+        "start": 499.44,
+        "end": 501.44,
+        "text": "That's exactly you.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "exactly"
+            }
+        ]
+    },
+    {
+        "start": 501.44,
+        "end": 503.44,
+        "text": "I wanted to give you a little something,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "little"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "wanted"
+            }
+        ]
+    },
+    {
+        "start": 503.44,
+        "end": 505.44,
+        "text": "This is a sweatshirt for you.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sweatshirt"
+            }
+        ]
+    },
+    {
+        "start": 507.44,
+        "end": 509.44,
+        "text": "I was five years old.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "old"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "years"
+            }
+        ]
+    },
+    {
+        "start": 509.44,
+        "end": 511.44,
+        "text": "I was in the Navy.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "navy"
+            }
+        ]
+    },
+    {
+        "start": 511.44,
+        "end": 513.44,
+        "text": "I was five years old.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "old"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "years"
+            }
+        ]
+    },
+    {
+        "start": 511.44,
+        "end": 513.44,
+        "text": "I was in the Navy.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "navy"
+            }
+        ]
+    },
+    {
+        "start": 513.44,
+        "end": 515.44,
+        "text": "And it was a rough time for me.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "rough"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "time"
+            }
+        ]
+    },
+    {
+        "start": 519.44,
+        "end": 521.44,
+        "text": "I love this for you,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "love"
+            }
+        ]
+    },
+    {
+        "start": 519.44,
+        "end": 521.44,
+        "text": "because I love you so much.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "love"
+            }
+        ]
+    },
+    {
+        "start": 521.44,
+        "end": 523.44,
+        "text": "I'm going to cherish this.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "cherish"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "going"
+            }
+        ]
+    },
+    {
+        "start": 523.44,
+        "end": 525.44,
+        "text": "Congratulations on everything.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "congratulations"
+            }
+        ]
+    },
+    {
+        "start": 525.44,
+        "end": 527.44,
+        "text": "Eternal Sunshine is out!",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "sunshine"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "eternal"
+            }
+        ]
+    },
+    {
+        "start": 527.44,
+        "end": 529.44,
+        "text": "And Ariana is performing for us later in the show.",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "ariana"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "performing"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "later"
+            }
+        ]
+    },
+    {
+        "start": 529.44,
+        "end": 532.44,
+        "text": "Come back more with Ron Howard and tonight's show,",
+        "categorias": [
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "howard"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "ron"
+            },
+            {
+                "categoria": null,
+                "id": null,
+                "keyword": "tonight"
+            }
+        ]
+    }
+]
